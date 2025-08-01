@@ -1,0 +1,22 @@
+[
+    {
+        "nama":"Angga Karunia",
+        "tempat lahir":"Bandung",
+        "tanggal lahir":"14-08-2008",
+        "alamat":{
+            "jalan":"Kp.Pasawahan",
+            "desa":"Sayati",
+            "kecamatan":"Margahayu"
+        },
+        "hobi":[
+            "Futsal",
+            "Bermain Playstation",
+            "Mendengarkan Musik"
+        ],
+        "kontak":{
+            "email":"anggapratamamarhas@gmail.com",
+            "instagram":"@4nggaaaaaaaaaaaaa",
+            "no hp":"+62 882 1817 6928"
+        }
+    }
+]
