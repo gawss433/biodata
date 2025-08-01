@@ -1,0 +1,142 @@
+[
+    {
+        "hero":"Lunox",
+        "tempat lahir":"Twilight Orb",
+        "peran":"Mage",
+        "spesialis":"Burst/Damage",
+        "latar belakang":"penyihir yang menjaga keseimbangan antara kekuatan Chaos dan Order dalam mimpinya",
+        "lane":[
+            "Gold Lane",
+            "Mid Lane",
+            "Hyper/Jungler"
+        ],
+        "skill pasif":{
+            "dreamland twist":"Buff",
+            "starlight pulse":"Area Efek/Heal",
+            "chaos assault":"Damage",
+            "cosmic fission":"Area Efek/Slow",
+            "order & chaos":"Invicible/Blink"
+        },
+        "harga hero":{
+            "koin":"32000 BP",
+            "diamond":"599"
+        },
+        "counter":[
+            "Freya",
+            "Eudora",
+            "Faramis",
+            "Argus",
+            "Ruby"
+        ]
+    },
+    {
+        "hero":"Hayabusa",
+        "peran":"Assassin",
+        "tempat lahir":"Scarlet Shadow, Cadia Riverlands",
+        "spesialis":"Ninjutsu",
+        "latar belakang":"Ninja yang menjaga desa dari kejahatan ninja lainnya",
+        "lane":[
+            "Hyper/Jungler"
+        ],
+        "skill pasif":{
+            "ninjutsu:trace of shadow":"Buff",
+            "ninjutsu:phantom shuriken":"Damage/Buff",
+            "ninjutsu:quad shadow":"Blink/Memanggil",
+            "ougi:shadow kill":"Burst Damage"
+        },
+        "harga hero":{
+            "koin":"32000 BP",
+            "diamond":"599"
+        },
+        "counter":[
+            "Eudora",
+            "Saber",
+            "Yin",
+            "Cyclops",
+            "Zilong"
+        ]
+    },
+    {
+        "hero":"Moskov",
+        "peran":"Marksman",
+        "tempat lahir":"Quiescence",
+        "spesialis":"Spear",
+        "latar belakang":"Memilih kegelepan untuk membalas dendam",
+        "lane":[
+            "Hyper/Jungler",
+            "Gold Lane"
+        ],
+        "skill pasif":{
+            "spear of quiescence":"Buff",
+            "abyss walker":"Blink/Buff",
+            "spear of misery":"CC/Damage",
+            "spear of destruction":"Slow/Teleport"
+        },
+        "harga hero":{
+            "koin":"32000 BP",
+            "diamond":"599"
+        },
+        "counter":[
+            "Bruno",
+            "Hanabi",
+            "Miya",
+            "Cyclops",
+            "Masha"
+        ]
+    },
+    {
+        "hero":"Kaja",
+        "peran":"Support/Fighter",
+        "tempat lahir":"Celestial Palace",
+        "spesialis":"Mendorong",
+        "latar belakang":"Pemimpin Nazar",
+        "lane":[
+            "Roam",
+            "Exp Lane"
+        ],
+        "skill pasif":{
+            "wrath sanction":"Buff",
+            "ring of order":"Area Efek/Slow",
+            "lightning bomb":"Blink/Damage",
+            "divine judgment":"CC/Buff"
+        },
+        "harga hero":{
+            "koin":"32000 BP",
+            "diamond":"599"
+        },
+        "counter":[
+            "Layla",
+            "Odette",
+            "Yve",
+            "Cyclops",
+            "Sun"
+        ]
+    },
+    {
+        "hero":"Atlas",
+        "peran":"Tank",
+        "tempat lahir":"Abysmal Sea",
+        "spesialis":"Open War",
+        "latar belakang":"Ingin hidup bebas dan melepaskan dirinya dari segel",
+        "lane":[
+            "Roam"
+        ],
+        "skill pasif":{
+            "frigid breath":"Buff/Debuff",
+            "annihilate":"Area Efek",
+            "perfect match":"CC/Blink",
+            "fatal links":"CC/Area Efek"
+        },
+        "harga hero":{
+            "koin":"32000 BP",
+            "diamond":"599"
+        },
+        "counter":[
+            "Valentina",
+            "Diggie",
+            "Wanwan",
+            "Alice",
+            "Ling"
+        ]
+    }
+]
